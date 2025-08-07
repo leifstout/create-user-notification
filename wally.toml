@@ -1,0 +1,13 @@
+[package]
+name = "leifstout/create-user-notification"
+description = "Fork of the official Roblox Open Cloud Create User Notification method"
+version = "0.1.0"
+license = "MIT"
+authors = ["Leif Stout <leifstout@gmail.com>"]
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+exclude = ["**"]
+include = ["src", "src/*", "default.project.json", "wally.lock", "wally.toml", "LICENSE"]
+
+[dependencies]
